@@ -33,3 +33,5 @@
 //     5. %e (real number in scientific format)
 //     6. %v (strength)
 //     7. %m (hierarchical names)
+//
+// Backus Naur Form for Verilog Grammar
