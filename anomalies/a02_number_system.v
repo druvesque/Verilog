@@ -1,6 +1,6 @@
 module number_system_sh;
-    reg [11:0] a;
-    reg [3:0] b;
+    integer a;
+    integer b;
     initial begin
         a = 12'shc7;
         b = -4'shd;
