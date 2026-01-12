@@ -35,3 +35,18 @@
 //     7. %m (hierarchical names)
 //
 // Backus Naur Form for Verilog Grammar
+//
+// Components of TestBench
+//     1. Initial
+//     2. Regular Delay
+//     3. System Task (monitor)
+//
+// VCD Dump: ASCII file that contains information about simulation time, scope
+//           and signal definitions, and signal value changes in the
+//           simulation run at any simulation time.
+//           - $dumpfile("file_name.vcd")
+//           - $dumpvars(0, tb_name) 0 --> how many levels below hierarchy specified
+//           - $dumpoff
+//           - $dumpon
+//           - $dumpflush (flush the VCD file buffer that is stored in memory)
+//
