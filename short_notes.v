@@ -50,3 +50,8 @@
 //           - $dumpon
 //           - $dumpflush (flush the VCD file buffer that is stored in memory)
 //
+// Data Types
+//     Nets (wire, wand, wor, tri, triand, trior, tri0, tri1, trireg, supply0, supply1, uwire)
+//     1. Wire: nets that are driven by a single gate or continuous assignment
+//     2. Net: used where multiple drivers drive a net
+//
