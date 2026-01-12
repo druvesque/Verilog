@@ -2,10 +2,11 @@
 module orgate(y, a, b);
     input a, b;
     output y;
-    module andgate(z, m, n);
-        input m, n;
-        output z;
-        and a1(z, m, n);
+    wire w1;
+    module andgate;
+        // input m, n;
+        // output z;
+        and a1(w1, a, b);
     endmodule
-    or r1(y, a, b);
+    or r1(y, w1, b);
 endmodule
