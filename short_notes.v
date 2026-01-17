@@ -18,6 +18,8 @@
 //     - Registers
 //     - Logic Value System (0, 1, x, z)
 //
+// Verilog allows ports to remain unconnected. 
+//
 // Verilog provides strength levels of logic state to resolve conflict b/w
 // drivers of different strength. If two signals of unequal strength are
 // driven on a wire, the stronger signal prevails.
