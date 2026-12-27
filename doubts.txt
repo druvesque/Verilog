@@ -1,0 +1,4 @@
+Q1. What is the meaning of signed hexadecimal format? 
+    What is the actual binary representation of 12'shc7 and -4'shd? 
+
+ 
